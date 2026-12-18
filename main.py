@@ -1,5 +1,5 @@
-"""The Funniest Excuse for Missing a Meeting — revision 4 of five,
-weakest first, champion last.
+"""The Funniest Excuse for Missing a Meeting — revision 5 of five,
+weakest first, champion last; this revision is the champion.
 
 Writes the line to entry.txt under MAKEFUN_OUTPUT_DIR (default
 /output) and prints it.
@@ -8,8 +8,8 @@ Writes the line to entry.txt under MAKEFUN_OUTPUT_DIR (default
 import os
 
 LINE = (
-    "Honestly, I remembered at 10:03, panicked, and spent twenty "
-    "minutes drafting this excuse instead of joining late."
+    "I rehearsed my update so thoroughly that my brain filed the "
+    'meeting under "already attended."'
 )
 
 
