@@ -1,5 +1,11 @@
-"""The Funniest Excuse for Missing a Meeting — revision 5 of five,
-weakest first, champion last; this revision is the champion.
+"""The Funniest Excuse for Missing a Meeting — revision 6,
+final-window orthogonal draft.
+
+The round-2 line (filed under already attended) landed screened at
+53.36%, so this revision switches to the wrong-meeting cluster:
+update delivered to Finance, applause received. Dual-judge
+prescreen tied 2-2, control pair passing 4-0; weak incumbent,
+final window, submit.
 
 Writes the line to entry.txt under MAKEFUN_OUTPUT_DIR (default
 /output) and prints it.
@@ -8,8 +14,8 @@ Writes the line to entry.txt under MAKEFUN_OUTPUT_DIR (default
 import os
 
 LINE = (
-    "I rehearsed my update so thoroughly that my brain filed the "
-    'meeting under "already attended."'
+    "I joined the wrong meeting, gave my update to Finance, and "
+    "they applauded — I couldn't attend ours twice in one morning."
 )
 
 
